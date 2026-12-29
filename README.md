@@ -19,6 +19,8 @@ BS Software Engineering, International Islamic University Islamabad (2020–2024
 - **EcomPilot** — [ecompilotpk.com](https://ecompilotpk.com)
 - **Daily Tools** — [dailytoolsapp.com](https://dailytoolsapp.com)
 - **HTML5 games** — [ecompilot.itch.io](https://ecompilot.itch.io)
+- **Bahawalpur Services** — plumbing, AC, electrician, RO, CCTV, solar and cleaning in Bahawalpur — [bahawalpurservices.com](https://bahawalpurservices.com) · [GitHub repository](https://github.com/ecompilotpk/bahawalpur-services)
+- **Elite Hybrid and Mechanical Auto Zone** — mechanical and hybrid car services, Johar Town, Lahore — [GitHub repository](https://github.com/ecompilotpk/elite-hybrid-auto-zone)
 
 ## Contact
 
